@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/hrms_test
+    username: test
+    password: test
+  jpa:
+    show-sql: false
+  flyway:
+    enabled: true
+
+app:
+  jwt:
+    secret: test-secret-key-for-integration-tests-min-32chars
+    expiration-ms: 28800000
+  security:
+    max-failed-attempts: 5
+    lockout-duration-minutes: 15

@@ -1,0 +1,1 @@
+ALTER TABLE employees ALTER COLUMN tax_id TYPE VARCHAR(10);
